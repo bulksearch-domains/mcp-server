@@ -1,0 +1,21 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.bulksearch-domains/bulk-domain-search",
+  "title": "Bulk Domain Search",
+  "description": "Check domain name availability in bulk: 1,000 names a call, or one word across 900+ extensions.",
+  "version": "0.2.0",
+  "websiteUrl": "https://bulksearch.domains/agents",
+  "icons": [
+    {
+      "src": "https://bulksearch.domains/web-app-manifest-512x512.png",
+      "mimeType": "image/png",
+      "sizes": ["512x512"]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.bulksearch.domains/mcp"
+    }
+  ]
+}
